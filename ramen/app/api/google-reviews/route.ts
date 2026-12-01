@@ -7,15 +7,15 @@ export const revalidate = 86400;
 
 type Review = { author: string; rating: number; text: string; when: string };
 
-// Snapshot from Google Maps 2026-10-31, used when GOOGLE_PLACES_API_KEY isn't set or the API fails.
+// Snapshot from Google Maps 2026-12-01, used when GOOGLE_PLACES_API_KEY isn't set or the API fails.
 const FALLBACK = {
-  rating: 4.8,
-  count: 31,
-  fiveStar: 27 as number | null,
+  rating: 4.7,
+  count: 49,
+  fiveStar: 41 as number | null,
   reviews: [
-    { author: "Elias D.", rating: 5, text: "Banger food, not spicey even for a swede", when: "October 2026" },
+    { author: "Sarah S.", rating: 5, text: "This is the ramen I have been missing for years! Tantanmen has been so hard to find, and this is amazing. And fresh noodles to boot. I had the meat version, and my husband had the vegetarian. We were both very satisfied.", when: "November 2026" },
+    { author: "Giang B.", rating: 5, text: "One of the best ramen we've had in Sweden! Love the texture of the noodles. The broth is creamy, mildly spicy, and savoury.", when: "October 2026" },
     { author: "Oscar F.", rating: 5, text: "Absolutely incredible place, the tastes are so exquisite and rich. Haven't tasted a place in Sweden or the Nordics that even comes close. The most enthusiastic and passionate owners, super cool place. Can't recommend it enough.", when: "October 2026" },
-    { author: "Nachi V.", rating: 5, text: "Loved the attention to detail and care that goes into each bowl. Their spicy tantanmen ramen has a cloudy and gently creamy broth which blends beautifully with the chili oil.", when: "October 2026" },
   ] as Review[],
 };
 
